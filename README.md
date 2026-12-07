@@ -206,4 +206,6 @@ output/                  generated cards (ignored by git)
 
 ## Fonts and licenses
 
+The code in this project is released under the [MIT License](LICENSE). The bundled fonts keep their own licenses.
+
 Great Vibes and Crimson Text are bundled under the SIL Open Font License; the license texts are in `assets/fonts/`.
