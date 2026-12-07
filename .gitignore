@@ -1,0 +1,33 @@
+# Real photos stay out of the repo (top level of images/ and inside ignore/, ignore2/).
+# Only the generic placeholders and the images/ guide are tracked.
+images/*
+!images/README.md
+!images/placeholder_*.jpg
+!images/ignore/
+!images/ignore2/
+images/ignore/*
+images/ignore2/*
+!images/ignore/placeholder_*.jpg
+!images/ignore2/placeholder_*.jpg
+
+# Personal / local files (picked up automatically by the build, never committed)
+*.local.json
+*.local.png
+*.backup.json
+README.personal.md
+
+# Generated output (rebuild with: python3 build_card.py)
+output/
+layout_numbers.json
+Christmas Card*
+
+# AI-assistant instruction files (kept in the private stash)
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+
+# Editor / OS / Python noise
+*.xcf
+__pycache__/
+*.pyc
+.DS_Store

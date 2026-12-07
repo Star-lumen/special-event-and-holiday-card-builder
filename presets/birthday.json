@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Happy",
+    "Birthday"
+  ],
+  "message": "Join us for cake, music and memories",
+  "names": "Sam turns 30 · Saturday, May 3",
+  "footer": "RSVP by April 20 at example.com/sam30",
+  "background": "#2b1b3d",
+  "text_color": "#ffffff",
+  "output_prefix": "Birthday"
+}

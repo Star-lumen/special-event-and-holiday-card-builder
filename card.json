@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Celebrating",
+    "Together"
+  ],
+  "message": "Add a short message here",
+  "names": "Name & Name · Date",
+  "footer": "Add another message here (RSVP, example.com, etc.)",
+  "background": "#000000",
+  "text_color": "#ffffff",
+  "output_prefix": "Card"
+}

@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Happy",
+    "Holidays"
+  ],
+  "message": "With all our love and memories",
+  "names": "Name & Name 2026",
+  "footer": "Photos and updates at example.com/holidays",
+  "background": "#000000",
+  "text_color": "#ffffff",
+  "output_prefix": "Holiday"
+}

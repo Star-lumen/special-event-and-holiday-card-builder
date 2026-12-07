@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Save",
+    "the Date"
+  ],
+  "message": "Something wonderful is coming",
+  "names": "Saturday, October 10, 2027",
+  "footer": "Details soon at example.com",
+  "background": "#0b3d2e",
+  "text_color": "#ffffff",
+  "output_prefix": "Save The Date"
+}

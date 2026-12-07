@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Congratu-",
+    "lations"
+  ],
+  "message": "The next chapter starts now",
+  "names": "Class of 2027",
+  "footer": "Open house details at example.com/grad",
+  "background": "#3a0d14",
+  "text_color": "#ffffff",
+  "output_prefix": "Graduation"
+}

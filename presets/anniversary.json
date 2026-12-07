@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Happy",
+    "Anniversary"
+  ],
+  "message": "Twenty-five years and counting",
+  "names": "Pat & Chris · 1999 – 2024",
+  "footer": "Photo album at example.com/25years",
+  "background": "#1c1c1c",
+  "text_color": "#ffffff",
+  "output_prefix": "Anniversary"
+}

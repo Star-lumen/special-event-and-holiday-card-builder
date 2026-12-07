@@ -1,0 +1,12 @@
+{
+  "headline": [
+    "Save the",
+    "Date"
+  ],
+  "message": "We're getting married!",
+  "names": "Alex & Jordan · June 14, 2027",
+  "footer": "Invitation to follow · example.com/wedding",
+  "background": "#14213d",
+  "text_color": "#ffffff",
+  "output_prefix": "Wedding"
+}
